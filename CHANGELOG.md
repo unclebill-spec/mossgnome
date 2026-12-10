@@ -4,6 +4,9 @@ Mossgnome and the Hidden Springs (published build). Newest first. Times are US E
 Every entry is one commit on `main`; to roll back, `git checkout <hash>` (look) or `git revert <hash>` (undo on main).
 Live: https://unclebill-spec.github.io/mossgnome/
 
+## 2026-12-09: Offline reload works after the first visit and after a service-worker update
+- **Service worker:** network-first `sw.js` is now `n64-app-v2`. It precaches the shell, stores any same-origin file of 12 MB or less (the page reports URLs it loaded), copies the previous cache forward on update, and serves the cached page when a reload is offline.
+
 ## 2026-10-02 16:45: N64 graphics guide, a paste-in build prompt and a minimal starter game anyone can copy
 - **`starter/`: the smallest complete game** (play: https://unclebill-spec.github.io/mossgnome/starter/). One clearing, a gnome you steer, a friend to talk to, a quest to find a glowing spring, and two swirling violet portals, in a day/night cycle with "gloom and glow" lights (blue cold-fire torches, violet and red lanterns, wisps, fireflies).
   - Everything you see is built from plain three.js shapes in about 450 lines (`starter/starter.js`); no model files. The gnome is 326 triangles, about 4,200 per frame.
