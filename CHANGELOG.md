@@ -4,6 +4,8 @@ Mossgnome and the Hidden Springs (published build). Newest first. Times are US E
 Every entry is one commit on `main`; to roll back, `git checkout <hash>` (look) or `git revert <hash>` (undo on main).
 Live: https://unclebill-spec.github.io/mossgnome/
 
+## 2026-12-12 20:52 ET: Service worker n64-app-v3 precaches the boot set on install and serves offline audio, including Range requests, from one full cached response.
+
 ## 2026-12-09: Offline reload works after the first visit and after a service-worker update
 - **Service worker:** network-first `sw.js` is now `n64-app-v2`. It precaches the shell, stores any same-origin file of 12 MB or less (the page reports URLs it loaded), copies the previous cache forward on update, and serves the cached page when a reload is offline.
 
