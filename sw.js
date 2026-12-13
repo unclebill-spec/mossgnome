@@ -210,7 +210,9 @@ self.addEventListener('fetch', (e) => {
 async function audioResponse(req, url, key, range) {
   if (self.navigator.onLine === false) return serveCachedAudio(key, range);
   try {
-    return await fetch(audioNetwork(url, range));
+    // audioNetwork() already returns the fetch promise; wrapping it in fetch() would
+    // request the URL "[object Promise]" (404) for every online audio load.
+    return await audioNetwork(url, range);
   } catch (err) {
     return serveCachedAudio(key, range);
   }

@@ -4,6 +4,8 @@ Mossgnome and the Hidden Springs (published build). Newest first. Times are US E
 Every entry is one commit on `main`; to roll back, `git checkout <hash>` (look) or `git revert <hash>` (undo on main).
 Live: https://unclebill-spec.github.io/mossgnome/
 
+## 2026-12-12 21:00 ET: Service worker fix: online audio loads go to the real file again (n64-app-v3 had requested "[object Promise]" and got a 404, logging a console error on the title screen).
+
 ## 2026-12-12 20:52 ET: Service worker n64-app-v3 precaches the boot set on install and serves offline audio, including Range requests, from one full cached response.
 
 ## 2026-12-09: Offline reload works after the first visit and after a service-worker update
