@@ -3,7 +3,7 @@
 
 Serves the repo on a free localhost port, loads index.html in headless Chromium,
 and records same-origin GETs from navigation through the title screen plus a few
-seconds of idle. Every sfx/*.wav and music/title.wav is included. Other music/*.wav
+seconds of idle. Every sfx/*.wav and music/title.m4a is included. Other music/*.wav
 files are left out (they cache on first play). Nothing over 12 MB is listed.
 
 Re-run from the repo root:
@@ -102,7 +102,7 @@ def file_size(rel):
 
 
 def other_music(rel):
-    return rel.startswith('music/') and rel.endswith('.wav') and rel != 'music/title.wav'
+    return rel.startswith('music/') and rel.endswith('.m4a') and rel != 'music/title.m4a'
 
 
 def collect_boot_urls(origin_holder):
@@ -188,7 +188,7 @@ def build_list(seen):
     for name in sorted(os.listdir(sfx_dir)):
         if name.endswith('.wav'):
             add(f'sfx/{name}', 'sfx')
-    add('music/title.wav', 'title music')
+    add('music/title.m4a', 'title music')
     add('precache.json', 'manifest')
     chosen.sort(key=lambda item: (item != './', item))
     return chosen, skipped

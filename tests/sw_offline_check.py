@@ -336,19 +336,19 @@ def main():
                 cached = page.evaluate(
                     """async () => {
                       const keys = await caches.keys();
-                      const cache = await caches.open('n64-app-v3');
+                      const cache = await caches.open('n64-app-v4');
                       const urls = (await cache.keys()).map((req) => req.url);
                       return {
                         keys,
                         n: urls.length,
-                        title: urls.some((u) => u.endsWith('/music/title.wav')),
+                        title: urls.some((u) => u.endsWith('/music/title.m4a')),
                         fizz: urls.some((u) => u.endsWith('/sfx/fizz.wav')),
                       };
                     }"""
                 )
                 check(
-                    'install precached title.wav and sfx/fizz.wav',
-                    cached.get('title') and cached.get('fizz') and 'n64-app-v3' in cached.get('keys', []),
+                    'install precached title.m4a and sfx/fizz.wav',
+                    cached.get('title') and cached.get('fizz') and 'n64-app-v4' in cached.get('keys', []),
                     str(cached),
                 )
 
@@ -399,7 +399,7 @@ def main():
                 check('offline reload has 0 console errors', not box['console'], '\n'.join(box['console'][:20]))
                 check('offline reload has 0 pageerrors', not box['page'], '\n'.join(box['page'][:20]))
 
-                for rel in ('music/title.wav', 'sfx/fizz.wav'):
+                for rel in ('music/title.m4a', 'sfx/fizz.wav'):
                     size = os.path.getsize(os.path.join(ROOT, rel))
                     head = file_head(rel, 0, 1024)
                     mid = file_head(rel, 100, 32)

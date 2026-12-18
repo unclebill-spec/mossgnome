@@ -4153,7 +4153,7 @@
       "loop_start_s": 5.217391304347826,
       "loop_end_s": 46.95652173913044,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/title.wav",
+      "wav": "music/title.m4a",
       "mid": "music/title.mid"
     },
     {
@@ -4180,7 +4180,7 @@
       "loop_start_s": 2.142857142857143,
       "loop_end_s": 36.42857142857143,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/town.wav",
+      "wav": "music/town.m4a",
       "mid": "music/town.mid"
     },
     {
@@ -4207,7 +4207,7 @@
       "loop_start_s": 4.615384615384615,
       "loop_end_s": 41.53846153846154,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/overworld.wav",
+      "wav": "music/overworld.m4a",
       "mid": "music/overworld.mid"
     },
     {
@@ -4234,7 +4234,7 @@
       "loop_start_s": 5.714285714285714,
       "loop_end_s": 51.42857142857143,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/dungeon.wav",
+      "wav": "music/dungeon.m4a",
       "mid": "music/dungeon.mid"
     },
     {
@@ -4261,7 +4261,7 @@
       "loop_start_s": 6.315789473684211,
       "loop_end_s": 56.8421052631579,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/marsh.wav",
+      "wav": "music/marsh.m4a",
       "mid": "music/marsh.mid"
     },
     {
@@ -4288,7 +4288,7 @@
       "loop_start_s": 1.8181818181818181,
       "loop_end_s": 30.90909090909091,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/battle.wav",
+      "wav": "music/battle.m4a",
       "mid": "music/battle.mid"
     },
     {
@@ -4315,7 +4315,7 @@
       "loop_start_s": 1.5384615384615385,
       "loop_end_s": 26.153846153846153,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/chase.wav",
+      "wav": "music/chase.m4a",
       "mid": "music/chase.mid"
     },
     {
@@ -4342,7 +4342,7 @@
       "loop_start_s": 1.7391304347826086,
       "loop_end_s": 29.565217391304348,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/boss.wav",
+      "wav": "music/boss.m4a",
       "mid": "music/boss.mid"
     },
     {
@@ -4369,7 +4369,7 @@
       "loop_start_s": 0,
       "loop_end_s": 1.8,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/spring.wav",
+      "wav": "music/spring.m4a",
       "mid": "music/spring.mid"
     },
     {
@@ -4396,7 +4396,7 @@
       "loop_start_s": 0.0,
       "loop_end_s": 6.857142857142857,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/victory.wav",
+      "wav": "music/victory.m4a",
       "mid": "music/victory.mid"
     },
     {
@@ -4423,7 +4423,7 @@
       "loop_start_s": 6.666666666666667,
       "loop_end_s": 60.0,
       "renderer": "fluidsynth:FluidR3_GM.sf2",
-      "wav": "music/ending.wav",
+      "wav": "music/ending.m4a",
       "mid": "music/ending.mid"
     }
   ],

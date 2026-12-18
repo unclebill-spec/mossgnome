@@ -2,7 +2,7 @@
 // so a first visit can reload offline as soon as the worker activates. Audio keeps one full 200
 // per URL and answers Range requests from that body when the network fails. An update copies the
 // previous n64-app-* cache forward, but entries already precached into this version win.
-const CACHE = 'n64-app-v3';
+const CACHE = 'n64-app-v4';
 const PREFIX = CACHE.replace(/v\d+$/, ''); // n64-app-v3 -> n64-app-
 const MAX_BYTES = 12 * 1024 * 1024;
 const SHELL = ['./', 'index.html', 'app.webmanifest', 'manifest.json'];
